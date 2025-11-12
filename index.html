@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biodata Tulus Prasetyo - AI Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-animation">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+
+    <div class="container">
+      <div class="header">
+        <div class="profile-pic-wrapper">
+          <label for="profileInput" class="profile-pic" id="profilePic">
+            <img
+              src="images/tulus.jpg"
+              alt="Foto Profil Default"
+              style="width: 100%; height: 100%; object-fit: cover"
+            />
+
+            <div class="upload-overlay">
+              <span class="upload-text">Ganti foto</span>
+            </div>
+          </label>
+          <input type="file" id="profileInput" accept="image/*" />
+        </div>
+
+        <h1>TULUS PRASETYO</h1>
+        <div class="title">Future AI Engineer</div>
+        <div class="personality">Ramah, Visioner, Berdedikasi</div>
+      </div>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-card-label">Umur</div>
+          <div class="info-card-value">20 Tahun</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-label">Tanggal Lahir</div>
+          <div class="info-card-value">30-05-2005</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-label">Asal</div>
+          <div class="info-card-value">Bangka Belitung</div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-label">Desa</div>
+          <div class="info-card-value">Sungaiselan</div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('overview', this)">
+          Overview
+        </button>
+        <button class="tab-btn" onclick="switchTab('stats', this)">
+          Stats
+        </button>
+        <button class="tab-btn" onclick="switchTab('skills', this)">
+          Skills
+        </button>
+        <button class="tab-btn" onclick="switchTab('interests', this)">
+          Interests
+        </button>
+        <button class="tab-btn" onclick="switchTab('vision', this)">
+          Vision
+        </button>
+      </div>
+
+      <div class="content">
+        <div id="overview" class="tab-content active">
+          <h3>📚 Pendidikan</h3>
+          <p>Mahasiswa - Universitas Muhammadiyah Bangka Belitung</p>
+
+          <h3 style="margin-top: 30px">👋 Tentang Saya</h3>
+          <div class="section">
+            <p>
+              Halo! Saya Tulus Prasetyo, seorang mahasiswa berenergi dari
+              Sungaiselan, Bangka Belitung yang sedang menggali dunia Artificial
+              Intelligence dengan antusiasme tinggi.
+            </p>
+            <p>
+              Dengan kepribadian yang ramah dan dedikasi tinggi, saya selalu
+              bersemangat untuk belajar dan berkontribusi kepada orang lain.
+              Setiap tantangan adalah kesempatan untuk tumbuh dan berkembang
+              menjadi versi yang lebih baik.
+            </p>
+            <p>
+              Di masa depan, saya ingin menjadi AI Engineer yang tidak hanya
+              mahir secara teknis, tetapi juga memiliki hati untuk menggunakan
+              teknologi demi kebaikan bersama dan menciptakan dampak positif
+              bagi masyarakat.
+            </p>
+          </div>
+        </div>
+
+        <div id="stats" class="tab-content">
+          <h3>⭐ Character Stats</h3>
+
+          <div class="stat">
+            <div class="stat-header">
+              <span>🧠 Intellect (Intelijen)</span>
+              <span>85/100</span>
+            </div>
+            <div class="stat-bar">
+              <div
+                class="stat-fill"
+                style="
+                  width: 85%;
+                  background: linear-gradient(90deg, #7c3aed, #3b82f6);
+                "
+              ></div>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-header">
+              <span>🏆 Dedication (Dedikasi)</span>
+              <span>90/100</span>
+            </div>
+            <div class="stat-bar">
+              <div
+                class="stat-fill"
+                style="
+                  width: 90%;
+                  background: linear-gradient(90deg, #dc2626, #f97316);
+                "
+              ></div>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-header">
+              <span>💡 Creativity (Kreativitas)</span>
+              <span>88/100</span>
+            </div>
+            <div class="stat-bar">
+              <div
+                class="stat-fill"
+                style="
+                  width: 88%;
+                  background: linear-gradient(90deg, #fbbf24, #f97316);
+                "
+              ></div>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-header">
+              <span>❤️ Kindness (Kebaikan)</span>
+              <span>92/100</span>
+            </div>
+            <div class="stat-bar">
+              <div
+                class="stat-fill"
+                style="
+                  width: 92%;
+                  background: linear-gradient(90deg, #ec4899, #dc2626);
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="skills" class="tab-content">
+          <h3>🎯 Skills & Expertise</h3>
+
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-icon">🤖</div>
+              <div class="skill-name">AI & Machine Learning</div>
+              <div class="skill-percent">85% Proficiency</div>
+              <div class="stat-bar" style="margin-top: 10px">
+                <div
+                  class="stat-fill"
+                  style="
+                    width: 85%;
+                    background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">🧠</div>
+              <div class="skill-name">Problem Solving</div>
+              <div class="skill-percent">88% Proficiency</div>
+              <div class="stat-bar" style="margin-top: 10px">
+                <div
+                  class="stat-fill"
+                  style="
+                    width: 88%;
+                    background: linear-gradient(90deg, #fbbf24, #f97316);
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">💬</div>
+              <div class="skill-name">Communication</div>
+              <div class="skill-percent">90% Proficiency</div>
+              <div class="stat-bar" style="margin-top: 10px">
+                <div
+                  class="stat-fill"
+                  style="
+                    width: 90%;
+                    background: linear-gradient(90deg, #ec4899, #f97316);
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">👑</div>
+              <div class="skill-name">Leadership</div>
+              <div class="skill-percent">82% Proficiency</div>
+              <div class="stat-bar" style="margin-top: 10px">
+                <div
+                  class="stat-fill"
+                  style="
+                    width: 82%;
+                    background: linear-gradient(90deg, #fbbf24, #dc2626);
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="interests" class="tab-content">
+          <h3>🎮 Hobi & Minat</h3>
+
+          <div class="interests-grid">
+            <div class="interest-card">
+              <div class="interest-icon">🏃</div>
+              <div class="interest-title">Running</div>
+              <div class="interest-desc">
+                Olahraga favorit untuk menjaga kesehatan dan fokus mental
+              </div>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon">🤖</div>
+              <div class="interest-title">AI Engineering</div>
+              <div class="interest-desc">
+                Passion untuk teknologi dan inovasi masa depan
+              </div>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon">💡</div>
+              <div class="interest-title">Problem Solving</div>
+              <div class="interest-desc">
+                Mencari solusi terbaik untuk setiap tantangan
+              </div>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon">🌍</div>
+              <div class="interest-title">Memberi Manfaat</div>
+              <div class="interest-desc">
+                Visi untuk memberikan dampak positif bagi dunia
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="vision" class="tab-content">
+          <h3>🎯 Visi & Misi</h3>
+
+          <div class="vision-card">
+            <div class="vision-text">
+              Menjadi AI Engineer yang dapat memberikan manfaat besar untuk
+              masyarakat dan dunia dengan mengembangkan teknologi yang etis,
+              berkelanjutan, dan berdampak positif untuk generasi masa depan.
+            </div>
+          </div>
+
+          <h3>🌟 Tujuan Utama</h3>
+
+          <div class="goals-grid">
+            <div class="goal-item">
+              <div class="goal-icon">💻</div>
+              <div class="goal-title">Teknologi</div>
+              <div class="goal-desc">
+                Menguasai AI & ML untuk menciptakan solusi nyata
+              </div>
+            </div>
+
+            <div class="goal-item">
+              <div class="goal-icon">🤝</div>
+              <div class="goal-title">Kolaborasi</div>
+              <div class="goal-desc">
+                Bekerja sama dengan tim untuk dampak maksimal
+              </div>
+            </div>
+
+            <div class="goal-item">
+              <div class="goal-icon">🌟</div>
+              <div class="goal-title">Inovasi</div>
+              <div class="goal-desc">
+                Menciptakan solusi yang berkelanjutan dan terukur
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>Made with passion 🔥 | Tulus Prasetyo - AI Engineer in Progress</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
